@@ -48,7 +48,7 @@ export default function ContactPage() {
 						variants={fadeIn('down', 0.2)}
 						className="text-center mb-12"
 					>
-						<h1 className="text-4xl font-bold mb-4">Get in Touch</h1>
+						<h1 className="text-4xl font-bold mb-4">Get in Touch 2</h1>
 						<p className="text-lg text-muted-foreground">
 							Have a question or want to work together? Feel free to reach out!
 						</p>
@@ -62,15 +62,15 @@ export default function ContactPage() {
 									<div className="space-y-4">
 										<div className="flex items-center">
 											<Phone className="h-5 w-5 text-primary mr-3" />
-											<p className="text-muted-foreground">+1 234 567 890</p>
+											<p className="text-muted-foreground">+92 3125739341</p>
 										</div>
 										<div className="flex items-center">
 											<Mail className="h-5 w-5 text-primary mr-3" />
-											<p className="text-muted-foreground">contact@example.com</p>
+											<p className="text-muted-foreground">usamaahmed302@gmail.com</p>
 										</div>
 										<div className="flex items-center">
 											<MapPin className="h-5 w-5 text-primary mr-3" />
-											<p className="text-muted-foreground">City, Country</p>
+											<p className="text-muted-foreground">Islamabad, Pakistan</p>
 										</div>
 									</div>
 								</CardContent>

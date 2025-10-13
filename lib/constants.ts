@@ -31,24 +31,24 @@ export const siteConfig = {
 			title: 'Certificates',
 			href: '/certificates',
 		},
-		{
-			title: 'Blog',
-			href: '/blog',
-		},
+		// {
+		// 	title: 'Blog',
+		// 	href: '/blog',
+		// },
 		{
 			title: 'Contact',
 			href: '/contact',
 		},
 	],
 	links: {
-		github: 'https://github.com/yourusername',
-		linkedin: 'https://linkedin.com/in/yourusername',
-		twitter: 'https://twitter.com/yourusername',
-		facebook: 'https://facebook.com/yourusername',
-		instagram: 'https://instagram.com/yourusername',
-		whatsapp: 'https://wa.me/yourphonenumber',
-		email: 'mailto:youremail@example.com',
-		phone: 'tel:+1234567890',
+		github: 'https://github.com/usamaahme/usamaahme',
+		linkedin: 'https://www.linkedin.com/in/usamaahmed302/',
+		// twitter: 'https://twitter.com/yourusername',
+		// facebook: 'https://facebook.com/yourusername',
+		// instagram: 'https://instagram.com/yourusername',
+		whatsapp: 'https://wa.me/+923125739341',
+		email: 'mailto:usamaahmed302@gmail.com',
+		phone: 'tel:+923125739341',
 	},
 };
 
@@ -59,36 +59,47 @@ export type Experience = {
 	startDate: string;
 	endDate: string;
 	description: string[];
-	technologies: string[];
 };
 
 export const experiences: Experience[] = [
 	{
-		title: 'Engineering Intern',
-		company: 'Tech Company',
-		location: 'City, Country',
-		startDate: 'May 2023',
-		endDate: 'Aug 2023',
+		title: 'Team lead AI/ML Engineer',
+		company: 'Aiobc',
+		location: 'Islamabad, Pakistan',
+		startDate: 'Jul 2024',
+		endDate: 'Present',
 		description: [
-			'Worked on developing and testing software components for embedded systems',
-			'Collaborated with senior engineers on project planning and execution',
-			'Implemented test procedures for quality assurance',
+			"Designed and led scalable AI/ML solutions; integrated models into product pipelines",
+			"Developed, trained, and optimized ML/DL models with production readiness",
+			"Drove MLOps practices: CI/CD for ML, deployment, monitoring, and lifecycle",
+			"Mentored engineers and aligned deliverables with product and stakeholder needs",
 		],
-		technologies: ['C++', 'Python', 'MATLAB', 'Git'],
 	},
 	{
-		title: 'Research Assistant',
-		company: 'University Lab',
-		location: 'City, Country',
+		title: 'Ai/ML Engineer',
+		company: 'smartdocument.ai',
+		location: 'Islamabad, Pakistan',
 		startDate: 'Jan 2023',
-		endDate: 'Apr 2023',
+		endDate: 'Apr 2024',
 		description: [
-			'Assisted in research focusing on advanced materials for mechanical applications',
-			'Conducted literature reviews and compiled research findings',
-			'Performed data analysis and visualization of experimental results',
+			'Assist in developing generative AI chatbots and voice agents, implementing conversation flows and integrating with APIs.',
+			'Support training and fine-tuning of language models, ensuring smooth deployment and performance in real-world applications.',
+			
 		],
-		technologies: ['MATLAB', 'CAD', 'Data Analysis', 'Python'],
 	},
+	{
+		title: 'jr Ai/ML Engineer',
+		company: 'Endpointclient ',
+		location: 'Islamabad, Pakistan',
+		startDate: 'june 2022',
+		endDate: 'Dec 2022',
+		description: [
+			'Assist in developing and deploying deep learning and computer vision models, working on tasks such as image classification, detection, and segmentation.',
+			'Support training, fine-tuning, and optimization of ML models, ensuring accuracy, efficiency, and smooth integration into production pipelines.',
+			
+		],
+	},
+	
 ];
 
 export type Project = {
@@ -102,31 +113,123 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
-		title: 'Smart Home Automation System',
+		title: 'Chatley.ai',
 		description:
-			'Designed and implemented a smart home automation system using IoT technologies to control lighting, temperature, and security features.',
-		image: 'https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg',
-		tags: ['IoT', 'Arduino', 'C++', 'Mobile App'],
-		link: '#',
-		repo: '#',
+			'AI-powered voice call automation platform: 24/7 AI agents, real-time transcription, CRM integrations, scheduling, analytics, and Stripe billing.',
+		image: '/images/chatley.png',
+		tags: ['React', 'Node.js', 'Express', 'Python', 'FastAPI', 'MongoDB', 'VAPI', 'Stripe', 'TailwindCSS', 'Firebase', 'Zapier'],
+		link: 'https://www.chatley.ai/',
 	},
 	{
-		title: 'Structural Analysis Software',
+		title: 'Kadastra.ai',
 		description:
-			'Developed software for structural analysis of beams and trusses using numerical methods and visualization techniques.',
-		image: 'https://images.pexels.com/photos/1036657/pexels-photo-1036657.jpeg',
-		tags: ['MATLAB', 'Python', 'FEA', 'Structural Engineering'],
-		link: '#',
-		repo: '#',
+			'AI-powered site assessment for instant CDC compliance with GIS mapping, Stripe subscriptions, S3 storage, and multi-role dashboards.',
+		image: '/images/Kadastra.png',
+		tags: ['AWS S3', 'Stripe', 'Python', 'FastAPI', 'Next.js', 'React', 'TailwindCSS', 'Radix UI', 'TypeScript', 'MongoDB'],
+		link: 'https://kadastra.ai/',
 	},
 	{
-		title: 'Renewable Energy Monitoring',
+		title: 'Brain Tumor Segmentation',
 		description:
-			'Created a system to monitor and analyze performance of solar panels and wind turbines for optimal energy production.',
-		image: 'https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg',
-		tags: ['Data Analysis', 'IoT', 'Renewable Energy', 'Visualization'],
-		link: '#',
-		repo: '#',
+			'3D medical imaging pipeline using Swin UNETR for precise tumor segmentation with FastAPI UI, visualization, and volumetric analysis.',
+		image: '/images/Brain-tumor.jpg',
+		tags: ['Python', 'PyTorch', 'Swin UNETR', 'FastAPI', 'NIfTI', 'DICOM'],
+		link: 'https://www.loom.com/share/7d3594aaba9b4bffb8bae31e0e788208?sid=ca0d34ac-656d-40b7-8bf3-1796ff28c386',
+	},
+	{
+		title: '914AI E-commerce Fraud Detection',
+		description:
+			'Real-time fraud detection for Shopify using AWS Lambda, DynamoDB, Neo4j, rule engine, and data visualization.',
+		image: '/images/914Ai-Fraud-detection.png',
+		tags: ['Python', 'AWS Lambda', 'DynamoDB', 'Neo4j', 'Shopify', 'Data Viz'],
+	},
+	{
+		title: 'AI Short Video Generation',
+		description:
+			'Pipeline that converts long-form videos into viral shorts: yt-dlp download, Deepgram transcription, LLM virality score, FFmpeg subtitles.',
+		image: '/images/video-generation.png',
+		tags: ['Python', 'yt-dlp', 'RapidAPI', 'Deepgram', 'LLM', 'FFmpeg', 'Frontend'],
+	},
+	{
+		title: 'AI Voice Agent',
+		description:
+			'Cost-optimized enterprise telephony: STT/TTS integration, intelligent caching, and VAPI orchestration for scalable voice workflows.',
+		image: '/images/voice-agent.png',
+		tags: ['Python', 'STT/TTS', 'VAPI', 'Caching', 'Voice'],
+	},
+	{
+		title: 'RAG Chatbot ',
+		description:
+			'Built a scalable RAG chatbot using LangChain and Pinecone to deliver factually accurate, context-aware answers by retrieving data from PDFs, databases, and web sources, reducing hallucinations for domains like healthcare, finance, and SaaS.',
+			image: '/images/chatbot.png',
+			tags: ['Python', 'Pinecone', 'Langchain', 'RAG'],
+	},
+	{
+		title: 'AI Image Generation Platform',
+		description:
+			'Multi-model image generation with custom diffusion models, DALL-E 3, ImageFX, and specialized human model training.',
+			image: 'https://images.pexels.com/photos/110854/pexels-photo-110854.jpeg',
+		tags: ['Diffusion', 'DALL-E 3', 'ImageFX', 'Python', 'Prompt Engineering'],
+	},
+	{
+		title: 'Agentic AI Project',
+		description:
+			'Autonomous multi-agent system with tool integration, planning, workflow automation, and performance monitoring.',
+			image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg',
+			tags: ['Python', 'LangChain', 'AutoGen', 'Multi-agent', 'Tool Use'],
+	},
+	{
+		title: 'AI Automation Project',
+		description:
+			'Document-to-knowledge-base automation with embeddings, MongoDB indexing, WhatsApp interface, and RAG over GPT-4o-mini.',
+			image: 'https://images.pexels.com/photos/3862370/pexels-photo-3862370.jpeg',
+			tags: ['n8n', 'OpenAI', 'MongoDB', 'WhatsApp API', 'RAG'],
+	},
+	{
+		title: 'Marketing Automation with Make.com & n8n',
+		description:
+			'End-to-end marketing automation: cold emails, Instagram ads, landing page integration, and multi-channel orchestration.',
+			image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg',
+			tags: ['Make.com', 'n8n', 'Lead Gen', 'Email', 'Automation'],
+	},
+	{
+		title: 'Simswap',
+		description:
+			'Decision tree experimentation using public APIs; interactive analytics dashboard.',
+		image: '/images/simswap.png',
+		tags: ['Python', 'Plotly', 'Dash', 'scikit-learn'],
+	},
+	// Additional automation projects
+	{
+		title: 'AI-Powered WhatsApp Chatbot',
+		description:
+			'Multi-modal RAG chatbot built on n8n with WhatsApp integration. Processes text, audio, images, and documents; uses GPT-4o-mini and MongoDB for context-aware answers.',
+		// image: 'https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg',
+		image: '/images/AI-powered-whatsapp-bot.png',
+		tags: ['n8n', 'OpenAI o1-mini', 'GPT-4o-mini', 'MongoDB', 'WhatsApp API', 'RAG', 'Chatbot'],
+	},
+	{
+		title: 'AI-Powered SaaS Automated Cold Email & Ads Campaigns',
+		description:
+			'Full-stack outreach SaaS automating cold emails, ad campaigns, and lead tracking using n8n and Make.com with GPT-4, Apollo, and Meta Ads integrations.',
+		// image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg',
+		image: '/images/Ai-Powered-Saas-Automated.jpg',
+		tags: ['Make.com', 'n8n', 'OpenAI', 'Apollo.io', 'Meta Ads', 'Lead Tracking'],
+	},
+	{
+		title: 'Cold Email Outreach / Email Marketing',
+		description:
+			'Automates lead fetch via Apollo/Apify → Sheets → JSON → GPT personalization → send via Lemlist; daily cap for deliverability and quality.',
+			image: '/images/cold-email.png',
+		tags: ['Make.com', 'Email Marketing', 'Apollo.io', 'OpenAI API', 'Google Sheets', 'Lemlist'],
+	},
+	{
+		title: 'Outreach System Automation (Leads to Sheets)',
+		description:
+			'End-to-end outreach: read from Sheets, parse/validate, GPT-crafted emails with delays, and update statuses back in Sheets.',
+		// image: 'https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg',
+		image: '/images/Outreach-system-automation.png',
+		tags: ['Make.com', 'Google Sheets', 'OpenAI API', 'Email Automation', 'Email Marketing'],
 	},
 ];
 
@@ -143,31 +246,15 @@ export type Education = {
 
 export const education: Education[] = [
 	{
-		degree: 'Bachelor of Science',
-		field: 'Mechanical Engineering',
-		institution: 'University Name',
-		location: 'City, Country',
+		degree: 'Bachelors in Computer Science',
+		field: 'BS_CS',
+		institution: 'University Of Haripur',
+		location: 'Haripur, Pakistan',
 		startDate: 'Sep 2020',
-		endDate: 'Present',
-		gpa: '3.8/4.0',
+		endDate: '2024',
+		gpa: '3.02/4',
 		achievements: [
-			'Dean\'s List (All Semesters)',
-			'Academic Excellence Scholarship',
-			'Senior Design Project Award',
-		],
-	},
-	{
-		degree: 'High School Diploma',
-		field: 'Science and Mathematics',
-		institution: 'High School Name',
-		location: 'City, Country',
-		startDate: 'Sep 2016',
-		endDate: 'Jun 2020',
-		gpa: '4.0/4.0',
-		achievements: [
-			'Valedictorian',
-			'National Mathematics Competition Finalist',
-			'Science Fair Gold Medal',
+			'Python Coding Hackathon Winner',
 		],
 	},
 ];
@@ -183,64 +270,127 @@ export type Certificate = {
 
 export const certificates: Certificate[] = [
 	{
-		title: 'Engineering Professional Certification',
-		issuer: 'Professional Engineering Association',
-		date: 'Nov 2023',
+		title: 'AWS Bedrock',
+		issuer: 'Deeplearning.ai',
+		date: 'Nov 2024',
 		id: 'CERT-12345',
-		url: '#',
-		pdf: '/certificates/sample.pdf',
+		// url: '#',
+		// pdf: '/certificates/sample.pdf',
 	},
 	{
-		title: 'CAD Design Specialist',
-		issuer: 'Autodesk',
+		title: 'Advanced Python Programming',
+		issuer: 'Coursera',
 		date: 'Jun 2023',
 		id: 'CERT-67890',
-		url: '#',
-		pdf: '/certificates/sample.pdf',
+		
 	},
 	{
-		title: 'Project Management Fundamentals',
-		issuer: 'Project Management Institute',
+		title: 'Machine Learning',
+		issuer: 'Coursera',
 		date: 'Mar 2023',
 		id: 'CERT-24680',
-		url: '#',
-		pdf: '/certificates/sample.pdf',
+		// url: '#',
+		// pdf: '/certificates/sample.pdf',
 	},
+	{
+		title: 'Deep learning',
+		issuer: 'Coursera',
+		date: 'Nov 2023',
+		id: 'CERT-12345',
+		// url: '#',
+		// pdf: '/certificates/sample.pdf',
+	},
+	{
+		title: 'Ai Agents',
+		issuer: 'Deeplearning.ai',
+		date: 'July 2025',
+		id: 'CERT-12345',
+		// url: '#',
+		// pdf: '/certificates/sample.pdf',
+	},
+	{
+		title: 'Google Clouds Vertex AI',
+		issuer: 'Anthropic',
+		date: 'Aug 2025',
+		id: 'CERT-12345',
+		// url: '#',
+		// pdf: '/certificates/sample.pdf',
+	},
+
 ];
 
 export type Skill = {
 	name: string;
 	level: number; // 1-10
-	category: 'technical' | 'software' | 'soft' | 'language';
+	category:
+		| 'Machine Learning'
+		| 'Deep Learning'
+		| 'Databases'
+		| 'Tools & Platforms'
+		| 'API Development'
+		| 'Cloud & DevOps'
+		| 'Generative AI';
 };
 
 export const skills: Skill[] = [
-	// Technical Skills
-	{ name: 'Mechanical Design', level: 9, category: 'technical' },
-	{ name: 'Structural Analysis', level: 8, category: 'technical' },
-	{ name: 'Thermodynamics', level: 7, category: 'technical' },
-	{ name: 'Control Systems', level: 8, category: 'technical' },
-	{ name: 'Circuit Design', level: 6, category: 'technical' },
+	// 🧠 Machine Learning
+	{ name: 'Scikit-learn', level: 10, category: 'Machine Learning' },
+	{ name: 'XGBoost', level: 10, category: 'Machine Learning' },
+	{ name: 'LightGBM', level: 10, category: 'Machine Learning' },
+	{ name: 'CatBoost', level: 10, category: 'Machine Learning' },
+	{ name: 'Pandas', level: 10, category: 'Machine Learning' },
+	{ name: 'NumPy', level: 10, category: 'Machine Learning' },
+	{ name: 'Matplotlib / Seaborn', level: 8, category: 'Machine Learning' },
 
-	// Software Skills
-	{ name: 'MATLAB', level: 9, category: 'software' },
-	{ name: 'AutoCAD', level: 8, category: 'software' },
-	{ name: 'SolidWorks', level: 9, category: 'software' },
-	{ name: 'Python', level: 7, category: 'software' },
-	{ name: 'C++', level: 6, category: 'software' },
-	{ name: 'ANSYS', level: 8, category: 'software' },
+	// 🤖 Deep Learning
+	{ name: 'TensorFlow', level: 10, category: 'Deep Learning' },
+	{ name: 'PyTorch', level: 10, category: 'Deep Learning' },
+	{ name: 'Keras', level: 8, category: 'Deep Learning' },
+	{ name: 'Hugging Face Transformers', level: 9, category: 'Deep Learning' },
+	{ name: 'Swin UNETR', level: 7, category: 'Deep Learning' },
+	{ name: 'ONNX', level: 7, category: 'Deep Learning' },
 
-	// Soft Skills
-	{ name: 'Problem Solving', level: 9, category: 'soft' },
-	{ name: 'Team Leadership', level: 8, category: 'soft' },
-	{ name: 'Project Management', level: 7, category: 'soft' },
-	{ name: 'Technical Writing', level: 8, category: 'soft' },
-	{ name: 'Presentation', level: 7, category: 'soft' },
+	// 🗄️ Databases
+	{ name: 'PostgreSQL', level: 10, category: 'Databases' },
+	{ name: 'MySQL', level: 8, category: 'Databases' },
+	{ name: 'MongoDB', level: 9, category: 'Databases' },
+	{ name: 'Neo4j', level: 7, category: 'Databases' },
+	{ name: 'Redis', level: 7, category: 'Databases' },
+	{ name: 'Elasticsearch', level: 7, category: 'Databases' },
 
-	// Languages
-	{ name: 'English', level: 10, category: 'language' },
-	{ name: 'Spanish', level: 6, category: 'language' },
-	{ name: 'French', level: 4, category: 'language' },
+	// ⚒️ Tools & Platforms
+	{ name: 'Jira', level: 8, category: 'Tools & Platforms' },
+	{ name: 'Zapier', level: 8, category: 'Tools & Platforms' },
+	{ name: 'Make.com', level: 10, category: 'Tools & Platforms' },
+	{ name: 'n8n', level: 10, category: 'Tools & Platforms' },
+	{ name: 'Twilio', level: 8, category: 'Tools & Platforms' },
+	{ name: 'Gohighlevel', level: 8, category: 'Tools & Platforms' },
+	{ name: 'Vapi', level: 7, category: 'Tools & Platforms' },
+
+	// ⚙️ API Development
+	{ name: 'Flask', level: 8, category: 'API Development' },
+	{ name: 'FastAPI', level: 10, category: 'API Development' },
+	{ name: 'Django REST Framework', level: 8, category: 'API Development' },
+	{ name: 'Streamlit', level: 9, category: 'API Development' },
+	{ name: 'GraphQL', level: 7, category: 'API Development' },
+
+	// ☁️ Cloud & DevOps
+	{ name: 'Git', level: 9, category: 'Cloud & DevOps' },
+	{ name: 'Docker', level: 9, category: 'Cloud & DevOps' },
+	{ name: 'AWS', level: 8, category: 'Cloud & DevOps' },
+	{ name: 'GCP', level: 7, category: 'Cloud & DevOps' },
+	{ name: 'Kubernetes', level: 7, category: 'Cloud & DevOps' },
+
+	// 🤯 Generative AI
+	{ name: 'RAG (Retrieval-Augmented Generation)', level: 8, category: 'Generative AI' },
+	{ name: 'LangChain', level: 9, category: 'Generative AI' },
+	{ name: 'Chatbots (LLMs)', level: 9, category: 'Generative AI' },
+	{ name: 'Voice Agents', level: 8, category: 'Generative AI' },
+	{ name: 'Vector Databases (Pinecone, Weaviate, FAISS)', level: 8, category: 'Generative AI' },
+	{ name: 'Prompt Engineering', level: 9, category: 'Generative AI' },
+	{ name: 'Fine-tuning LLMs', level: 8, category: 'Generative AI' },
+	{ name: 'ASR (Automatic Speech Recognition)', level: 8, category: 'Generative AI' },
+	{ name: 'TTS (Text-to-Speech)', level: 8, category: 'Generative AI' }
 ];
 
 export type BlogPost = {

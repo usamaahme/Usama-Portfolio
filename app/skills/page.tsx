@@ -8,10 +8,13 @@ import { skills } from '@/lib/constants';
 import { fadeIn, staggerContainer } from '@/lib/motion';
 
 export default function SkillsPage() {
-	const technicalSkills = skills.filter(skill => skill.category === 'technical');
-	const softwareSkills = skills.filter(skill => skill.category === 'software');
-	const softSkills = skills.filter(skill => skill.category === 'soft');
-	const languageSkills = skills.filter(skill => skill.category === 'language');
+	const mlSkills = skills.filter(skill => skill.category === 'Machine Learning');
+	const dlSkills = skills.filter(skill => skill.category === 'Deep Learning');
+	const dbSkills = skills.filter(skill => skill.category === 'Databases');
+	const toolsSkills = skills.filter(skill => skill.category === 'Tools & Platforms');
+	const apiSkills = skills.filter(skill => skill.category === 'API Development');
+	const devopsSkills = skills.filter(skill => skill.category === 'Cloud & DevOps');
+	const genAISkills = skills.filter(skill => skill.category === 'Generative AI');
 
 	const SkillCategory = ({
 		title,
@@ -20,7 +23,7 @@ export default function SkillsPage() {
 		delay
 	}: {
 		title: string;
-		skills: typeof technicalSkills;
+		skills: typeof mlSkills;
 		icon: React.ReactNode;
 		delay: number;
 	}) => (
@@ -73,27 +76,45 @@ export default function SkillsPage() {
 
 					<div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 						<SkillCategory
-							title="Technical Skills"
-							skills={technicalSkills}
+							title="Machine Learning"
+							skills={mlSkills}
 							icon={<Cpu className="h-6 w-6 text-primary" />}
 							delay={0.3}
 						/>
 						<SkillCategory
-							title="Software Proficiency"
-							skills={softwareSkills}
+							title="Deep Learning"
+							skills={dlSkills}
+							icon={<Brain className="h-6 w-6 text-accent" />}
+							delay={0.35}
+						/>
+						<SkillCategory
+							title="Databases"
+							skills={dbSkills}
 							icon={<Code2 className="h-6 w-6 text-secondary" />}
 							delay={0.4}
 						/>
 						<SkillCategory
-							title="Soft Skills"
-							skills={softSkills}
-							icon={<Brain className="h-6 w-6 text-accent" />}
+							title="Tools & Platforms"
+							skills={toolsSkills}
+							icon={<Languages className="h-6 w-6 text-primary" />}
+							delay={0.45}
+						/>
+						<SkillCategory
+							title="API Development"
+							skills={apiSkills}
+							icon={<Code2 className="h-6 w-6 text-secondary" />}
 							delay={0.5}
 						/>
 						<SkillCategory
-							title="Languages"
-							skills={languageSkills}
-							icon={<Languages className="h-6 w-6 text-primary" />}
+							title="Cloud & DevOps"
+							skills={devopsSkills}
+							icon={<Cpu className="h-6 w-6 text-primary" />}
+							delay={0.55}
+						/>
+						<SkillCategory
+							title="Generative AI"
+							skills={genAISkills}
+							icon={<Brain className="h-6 w-6 text-accent" />}
 							delay={0.6}
 						/>
 					</div>

@@ -69,16 +69,7 @@ export default function ExperiencePage() {
 											</ul>
 										</div>
 
-										<div className="mt-6">
-											<h3 className="text-lg font-semibold mb-3">Technologies & Tools</h3>
-											<div className="flex flex-wrap gap-2">
-												{exp.technologies.map((tech, i) => (
-													<Badge key={i} variant="secondary">
-														{tech}
-													</Badge>
-												))}
-											</div>
-										</div>
+										{/* Technologies & Tools section removed */}
 									</CardContent>
 								</Card>
 							</motion.div>
