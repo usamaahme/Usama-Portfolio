@@ -43,7 +43,7 @@ export const siteConfig = {
 	links: {
 		github: 'https://github.com/usamaahme/usamaahme',
 		linkedin: 'https://www.linkedin.com/in/usamaahmed302/',
-		// twitter: 'https://twitter.com/yourusername',
+		twitter: 'https://twitter.com/yourusername',
 		// facebook: 'https://facebook.com/yourusername',
 		// instagram: 'https://instagram.com/yourusername',
 		whatsapp: 'https://wa.me/+923125739341',
