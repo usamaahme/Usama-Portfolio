@@ -3,9 +3,9 @@
 import { motion } from 'framer-motion';
 import { Calendar, MapPin, Award } from 'lucide-react';
 
-import { Card, CardContent } from '@/components/ui/card';
-import { education } from '@/lib/constants';
-import { fadeIn, staggerContainer } from '@/lib/motion';
+import { Card, CardContent } from '../../components/ui/card';
+import { education } from '../../lib/constants';
+import { fadeIn, staggerContainer } from '../../lib/motion';
 
 export default function EducationPage() {
 	return (

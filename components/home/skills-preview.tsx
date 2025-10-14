@@ -4,11 +4,11 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { SectionHeader } from '@/components/ui/section-header';
-import { skills } from '@/lib/constants';
-import { staggerContainer, fadeIn } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { Card, CardContent } from '../../components/ui/card';
+import { SectionHeader } from '../../components/ui/section-header';
+import { skills } from '../../lib/constants';
+import { staggerContainer, fadeIn } from '../../lib/motion';
 
 export function SkillsPreview() {
 	// Filter top skills from each category (3 per category)

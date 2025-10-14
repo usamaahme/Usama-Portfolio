@@ -5,12 +5,12 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight, Github, ExternalLink } from 'lucide-react';
 
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Card, CardContent, CardFooter } from '@/components/ui/card';
-import { SectionHeader } from '@/components/ui/section-header';
-import { projects } from '@/lib/constants';
-import { staggerContainer, fadeInScale } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { Badge } from '../../components/ui/badge';
+import { Card, CardContent, CardFooter } from '../../components/ui/card';
+import { SectionHeader } from '../../components/ui/section-header';
+import { projects } from '../../lib/constants';
+import { staggerContainer, fadeInScale } from '../../lib/motion';
 
 export function ProjectsPreview() {
 	// Only show the first 3 projects in the preview

@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import { Linkedin, Github,  Phone, Mail, MessageSquare } from 'lucide-react';
 
-import { siteConfig } from '@/lib/constants';
-import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
+import { siteConfig } from '../../lib/constants';
+import { Button } from '../../components/ui/button';
+import { Separator } from '../../components/ui/separator';
 
 export function Footer() {
 	const currentYear = new Date().getFullYear();

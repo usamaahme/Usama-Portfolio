@@ -7,8 +7,8 @@ import { ArrowRight, FileDown } from 'lucide-react';
 import * as THREE from 'three';
 import NET from 'vanta/dist/vanta.net.min';
 
-import { Button } from '@/components/ui/button';
-import { fadeIn, staggerContainer } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { fadeIn, staggerContainer } from '../../lib/motion';
 
 export function HeroSection() {
 	const [vantaEffect, setVantaEffect] = useState<any>(null);

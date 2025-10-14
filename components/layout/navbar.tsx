@@ -6,19 +6,19 @@ import { usePathname } from 'next/navigation';
 import { motion } from 'framer-motion';
 import { X, Menu, ChevronDown } from 'lucide-react';
 
-import { siteConfig } from '@/lib/constants';
-import { Button } from '@/components/ui/button';
+import { siteConfig } from '../../lib/constants';
+import { Button } from '../../components/ui/button';
 import {
 	Sheet,
 	SheetContent,
 	SheetTrigger,
-} from '@/components/ui/sheet';
+} from '../../components/ui/sheet';
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+} from '../../components/ui/dropdown-menu';
 
 export function Navbar() {
 	const [isScrolled, setIsScrolled] = useState(false);

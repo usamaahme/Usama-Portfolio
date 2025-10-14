@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { ArrowDownCircle } from 'lucide-react';
 
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { fadeIn, staggerContainer } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { Card, CardContent } from '../../components/ui/card';
+import { fadeIn, staggerContainer } from '../../lib/motion';
 
 export default function AboutPage() {
 	return (

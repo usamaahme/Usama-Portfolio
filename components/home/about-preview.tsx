@@ -5,10 +5,10 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
-import { Button } from '@/components/ui/button';
-import { SectionHeader } from '@/components/ui/section-header';
-import { Card, CardContent } from '@/components/ui/card';
-import { fadeIn } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { SectionHeader } from '../../components/ui/section-header';
+import { Card, CardContent } from '../../components/ui/card';
+import { fadeIn } from '../../lib/motion';
 
 export function AboutPreview() {
 	return (

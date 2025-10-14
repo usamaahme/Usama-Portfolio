@@ -5,11 +5,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Github, ExternalLink } from 'lucide-react';
 
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Card, CardContent, CardFooter } from '@/components/ui/card';
-import { projects } from '@/lib/constants';
-import { staggerContainer, fadeInScale } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { Badge } from '../../components/ui/badge';
+import { Card, CardContent, CardFooter } from '../../components/ui/card';
+import { projects } from '../../lib/constants';
+import { staggerContainer, fadeInScale } from '../../lib/motion';
 
 export default function ProjectsPage() {
 	return (

@@ -4,11 +4,11 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send } from 'lucide-react';
 
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import { SectionHeader } from '@/components/ui/section-header';
-import { fadeIn } from '@/lib/motion';
+import { Button } from '../../components/ui/button';
+import { Input } from '../../components/ui/input';
+import { Textarea } from '../../components/ui/textarea';
+import { SectionHeader } from '../../components/ui/section-header';
+import { fadeIn } from '../../lib/motion';
 
 export function ContactPreview() {
 	const [formState, setFormState] = useState({
