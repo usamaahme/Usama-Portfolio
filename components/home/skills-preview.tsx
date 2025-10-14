@@ -11,19 +11,23 @@ import { skills } from '../../lib/constants';
 import { staggerContainer, fadeIn } from '../../lib/motion';
 
 export function SkillsPreview() {
-	// Filter top skills from each category (3 per category)
+	// Filter top skills by actual category strings defined in lib/constants.ts
+	const technicalCategories = ['Machine Learning', 'Deep Learning'];
+	const softwareCategories = ['Databases', 'Tools & Platforms', 'API Development', 'Cloud & DevOps'];
+	const generativeCategories = ['Generative AI'];
+
 	const topTechnicalSkills = skills
-		.filter(skill => skill.category === 'technical')
+		.filter(skill => technicalCategories.includes(skill.category))
 		.sort((a, b) => b.level - a.level)
 		.slice(0, 3);
 
 	const topSoftwareSkills = skills
-		.filter(skill => skill.category === 'software')
+		.filter(skill => softwareCategories.includes(skill.category))
 		.sort((a, b) => b.level - a.level)
 		.slice(0, 3);
 
-	const topSoftSkills = skills
-		.filter(skill => skill.category === 'soft')
+	const topGenerativeSkills = skills
+		.filter(skill => generativeCategories.includes(skill.category))
 		.sort((a, b) => b.level - a.level)
 		.slice(0, 3);
 
@@ -110,7 +114,7 @@ export function SkillsPreview() {
 							<CardContent className="p-6">
 								<h3 className="text-xl font-bold mb-4">Soft Skills</h3>
 								<div className="space-y-4">
-									{topSoftSkills.map((skill, index) => (
+									{topGenerativeSkills.map((skill, index) => (
 										<div key={index}>
 											<div className="flex justify-between mb-1">
 												<span>{skill.name}</span>
